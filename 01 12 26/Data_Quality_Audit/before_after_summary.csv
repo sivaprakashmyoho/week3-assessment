@@ -1,0 +1,6 @@
+Metric,Before cleaning,After cleaning
+Total rows,32,29
+Missing emails,15,14
+Duplicate customers,3,0
+Invalid ages,2,0
+Invalid phone numbers,3,2

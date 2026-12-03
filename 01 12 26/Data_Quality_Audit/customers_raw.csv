@@ -1,0 +1,33 @@
+customer_id,name,email,age,city,phone
+1,Arun,arun@gmail.com,25,Chennai,9876543210
+2,Bala,,30,chennai,9876543210
+3,Charan,charan@gmail.com,28,CHENNAI ,987654321
+4,Divya,,24,Madurai,9876543210
+5,Ezhil,ezhil@gmail.com,-5,Trichy,12345
+6,Farah,,32,Chennai,9876543210
+7,Gokul,gokul@gmail.com,250,Coimbatore,9876543210
+8,Hari,,27,Madurai,9876543210
+9,Isha,isha@gmail.com,22,Chennai,9876543210
+10,Jagan,,35,Salem,9876543210
+11,Kavin,kavin@gmail.com,29,Trichy,9876543210
+12,Latha,,31,chennai,9876543210
+13,Mani,mani@gmail.com,26,Madurai,9876543210
+14,Nila,,23,Chennai,9876543210
+15,Om,om@gmail.com,40,Salem,9876543210
+16,Priya,,28,Coimbatore,9876543210
+17,Rahul,rahul@gmail.com,33,Chennai,9876543210
+18,Sita,,21,Madurai,9876543210
+19,Tamil,tamil@gmail.com,27,Trichy,9876543210
+20,Uma,,34,Chennai,9876543210
+21,Vijay,vijay@gmail.com,29,Salem,9876543210
+22,Waseem,,36,Coimbatore,9876543210
+23,Xavier,xavier@gmail.com,25,Chennai,9876543210
+24,Yamini,,30,Madurai,9876543210
+25,Zara,zara@gmail.com,24,Trichy,9876543210
+26,Arun,arun@gmail.com,25,Chennai,9876543210
+27,Bala,,30,chennai,9876543210
+28,Charan,charan@gmail.com,28,CHENNAI ,987654321
+29,Anu,anu@gmail.com,27,Chennai,9876543210
+30,Babu,,31,Madurai,9876543210
+31,Chitra,chitra@gmail.com,26,Salem,9876543210
+32,Deepak,,29,Trichy,9876543210

@@ -1,0 +1,11 @@
+Ticket,Actual Category,Predicted Category
+The API returns an internal server error,Technical,Technical
+The search function is not working,Technical,Technical
+My refund has not arrived yet,Billing,Technical
+I need a refund for my recent payment,Billing,Billing
+My subscription renewal payment failed,Billing,Billing
+I receive an error when saving data,Technical,Technical
+My username is not being accepted,Account,Technical
+Why was I charged an extra fee?,Billing,Billing
+Please deactivate my user account,Account,Account
+I want to update my profile information,Account,Account

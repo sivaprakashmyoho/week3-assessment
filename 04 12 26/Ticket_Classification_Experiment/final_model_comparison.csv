@@ -1,0 +1,4 @@
+Model,Accuracy
+TF-IDF + Logistic Regression,0.8
+Keyword Rule Classifier,0.9
+Sentence Embeddings + Logistic Regression,1.0
